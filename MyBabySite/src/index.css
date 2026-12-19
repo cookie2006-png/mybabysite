@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { font-family: 'Quicksand', sans-serif; color: #4a3b4f; min-height: 100vh; }
+.serif { font-family: 'Cormorant Garamond', serif; }
+.glass {
+  background: rgba(255,255,255,.35);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255,255,255,.65);
+  box-shadow: 0 8px 32px rgba(150,110,160,.18);
+  border-radius: 1.5rem;
+}
+@keyframes float { 0%,100% { transform: translateY(0) rotate(0) } 50% { transform: translateY(-18px) rotate(8deg) } }
+@keyframes spin360 { to { transform: rotate(360deg) } }
+@keyframes pop { from { transform: scale(.6); opacity: 0 } to { transform: scale(1); opacity: 1 } }
+@keyframes zoomIn { from { transform: scale(.4) } to { transform: scale(2.4) } }
+.cd { animation: spin360 6s linear infinite; }
+@keyframes grow { from { transform: scaleY(0) } to { transform: scaleY(1) } }
+@keyframes bloom { from { transform: scale(0) rotate(-40deg); opacity: 0 } to { transform: scale(1) rotate(0); opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+@keyframes draw { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
